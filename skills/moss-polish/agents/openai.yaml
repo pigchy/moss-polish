@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moss Polish"
+  short_description: "Use true Word tracked changes and comments for DOCX polishing."
+  default_prompt: "Polish this Word document using true tracked changes, preserve formatting, and deliver reviewed DOCX files."

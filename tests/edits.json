@@ -1,0 +1,21 @@
+[
+  {
+    "type": "replace",
+    "part": "word/document.xml",
+    "anchor": "大力推进重点项目建设",
+    "old": "大力",
+    "new": "加快"
+  },
+  {
+    "type": "insert_after",
+    "part": "word/document.xml",
+    "anchor": "持续优化工作机制。",
+    "text": "进一步提升工作闭环管理水平。"
+  },
+  {
+    "type": "comment",
+    "part": "word/document.xml",
+    "anchor": "2023年完成全部任务",
+    "comment": "请核实年份和完成口径。"
+  }
+]
